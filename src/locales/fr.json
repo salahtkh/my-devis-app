@@ -1,0 +1,30 @@
+{
+"app": {
+"title": "Devis en ligne",
+"home": "Accueil",
+"catalog": "Catalogue",
+"login": "Connexion",
+"register": "Inscription",
+"dashboard": "Tableau de bord",
+"language": "Langue",
+"dark_mode": "Mode nuit",
+"request_quote": "Demander un devis",
+"my_requests": "Mes demandes"
+},
+"home": {
+"hero": "Demandez votre devis en quelques clics",
+"cta": "Voir le catalogue"
+},
+"auth": {
+"email": "Email",
+"password": "Mot de passe",
+"first_name": "Prénom",
+"last_name": "Nom",
+"phone": "Téléphone",
+"submit": "Envoyer"
+},
+"catalog": {
+"filter_nature": "Filtrer par nature",
+"add_to_request": "Ajouter à la demande"
+}
+}

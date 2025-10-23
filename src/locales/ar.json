@@ -1,0 +1,30 @@
+{
+"app": {
+"title": "طلبات عروض الأسعار",
+"home": "الرئيسية",
+"catalog": "كتالوج",
+"login": "تسجيل الدخول",
+"register": "التسجيل",
+"dashboard": "لوحة التحكم",
+"language": "اللغة",
+"dark_mode": "وضع الليل",
+"request_quote": "طلب عرض سعر",
+"my_requests": "طلباتي"
+},
+"home": {
+"hero": "اطلب عرض السعر في بضع نقرات",
+"cta": "عرض الكتالوج"
+},
+"auth": {
+"email": "البريد الإلكتروني",
+"password": "كلمة المرور",
+"first_name": "الاسم",
+"last_name": "النسب",
+"phone": "الهاتف",
+"submit": "إرسال"
+},
+"catalog": {
+"filter_nature": "تصفية حسب الطبيعة",
+"add_to_request": "أضف للطلب"
+}
+}
